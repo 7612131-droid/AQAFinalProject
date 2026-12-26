@@ -87,12 +87,6 @@ public class HomePageStepDefinition {
         homePage.selectRegionInFilter();
     }
 
-    @And("User click apply region button in the filter on the home page")
-    public void clickApplyRegionButton() {
-
-    }
-
-
     @And("User click on the field model in the filter on the home page")
     public void clickOnFieldModelCar() {
         homePage.clickOnFieldModelCar();
@@ -130,8 +124,5 @@ public class HomePageStepDefinition {
         homePage.clickNewCarButton();
     }
 
-    @And("User clicks on the region field in the filter on the home page")
-    public void clickOnRegionField() {
 
-    }
 }

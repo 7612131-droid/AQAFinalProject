@@ -62,7 +62,8 @@ public class LoginPage {
     }
 
     public void textErrorMessageEmailForm() {
-        TEXT_ERROR_MESSAGE_EMAIL_FORM = $("[class=\"error login-link\"]").shouldBe(visible, Duration.ofSeconds(7)).getText();
+        TEXT_ERROR_MESSAGE_EMAIL_FORM = $("[class=\"error login-link\"]").shouldBe(visible, Duration.ofSeconds(7))
+                .getText();
     }
 
     public void checkErrorMessage() {

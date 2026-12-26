@@ -118,9 +118,7 @@ public class HomePage {
 
     }
 
-    public void clickOnRegionField() {
 
-    }
 }
 
 

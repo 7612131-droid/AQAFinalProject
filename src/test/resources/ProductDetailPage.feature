@@ -9,7 +9,7 @@ Feature: Verify functionality on the product detail page
     Then Verify extra options is open on the product detail page
 
 
-  Scenario:Verify functionality "Seller's suggestions" button from the product detail page
+  Scenario:Verify user can see all advertisement after clicking "Seller's suggestions" button on the product detail page
     Given User opens home page
     When User accepts cookies if banner is shown
     And User clicks "New cars" on the navigation menu on top home page
@@ -31,7 +31,7 @@ Feature: Verify functionality on the product detail page
     Then Verify the next photo is displayed on the photo on the product detail page
 
 
-  Scenario:Verify adding product element in the favorite list from the product detail page
+  Scenario:Verify user can add product element to the favorite list from the product detail page
     Given User opens home page
     When User clicks "Used cars" on the navigation menu on top home page
     And User accepts cookies if banner is shown
@@ -42,7 +42,7 @@ Feature: Verify functionality on the product detail page
     And User clicks on the hart button on the top side on product detail page
     Then Verify adding car is displayed on the favorite list
 
-  Scenario: Verify functionality Company button from the product detail page (it dosen't work)!!!!
+  Scenario: Verify user can see information about company after clicking Company button on the product detail page
     Given User opens home page
     When User accepts cookies if banner is shown
     And User clicks "New cars" on the navigation menu on top home page
